@@ -1,0 +1,467 @@
+body {
+  background-color: #000000;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  height: 999vh;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+
+.sl {
+  padding: 10px;
+  font-size: x-large;
+  font-style: italic;
+  font-weight: 200;
+  color: aliceblue;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+  transition: all 0.3s ease;
+}
+
+.sl:hover {
+  border: none;
+  border-radius: 50%;
+  background-color: #ffffff1a;
+}
+
+.sl.active-link {
+  background-color: #ffffff1a;
+  color: #00ffcc;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+
+.sidebar {
+  margin-top: 0%;
+  margin-left: 1%;
+  width: 300px;
+  height: 100vh;
+  overflow-y: auto;
+  background-color: rgb(5, 16, 46);
+  position: fixed;
+  top: 0;
+  left: 0;
+  /* transition: transform 0.4s ease; */
+  /* overflow-x: hidden; */
+  border: 2px solid rgba(128, 128, 128, 0.174);
+  border-radius: 4%;
+  box-shadow: 3px 3px rgba(0, 1, 71, 0.77),
+    -1em 0 0.4em rgba(8, 1, 63, 0.905);
+  animation-name: slide;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  animation-fill-mode: forwards;
+  animation-delay: 0.2s;
+  animation-direction: alternate-reverse;
+  /* animation-play-state: running; */
+}
+
+@keyframes slide {
+  from {
+    width: 250px;
+    transition: margin-left 0.5s ease;
+    opacity: 0.6;
+  }
+
+  to {
+    width: 362px;
+    transition: margin-right 0.5s ease;
+  }
+}
+
+.sidebar a {
+  color: aliceblue;
+  font-size: large;
+  display: block;
+  border: none;
+  text-decoration: none;
+  text-align: center;
+  /* padding-left: 40%; */
+}
+
+.sidebar a:hover {
+  background-color: rgba(3, 23, 49, 0.379);
+  color: rgba(249, 215, 170, 0.866);
+}
+
+.content {
+  position: static;
+  /* margin-left: 50%; */
+  /* width: 600px; */
+  /* margin-top: 5%; */
+  /* height: 99vh; */
+  background-color: #000000;
+  border: none;
+  border-radius: 4%;
+  box-shadow: 3px 3px rgba(106, 249, 4, 0.767),
+    -1em 0 0.4em rgba(31, 255, 1, 0.482);
+  overflow-x: hidden;
+  overflow-y: hidden;
+  animation-name: contentAnime;
+  animation-duration: 3s;
+  animation-iteration-count: 2;
+  animation-fill-mode: forwards;
+  animation-delay: 0.2s;
+  animation-direction: alternate-reverse;
+}
+
+@keyframes contentAnime {
+  from {
+    width: 60px;
+    height: 99vh;
+    transition: margin-left 0.5s ease;
+    margin-left: 10%;
+    opacity: 0;
+  }
+
+  to {
+    height: 99vh;
+    width: 990px;
+    opacity: 1;
+    margin-left: 25%;
+    transition: margin-right 0.5s ease;
+  }
+}
+
+.content h1 {
+  position: absolute;
+  margin-top: 5%;
+  margin-left: 8%;
+  color: rgb(250, 250, 252);
+}
+
+.content div {
+  width: 700px;
+  height: 700px;
+  color: whitesmoke;
+  margin-top: 12%;
+  margin-left: 9.9%;
+
+  box-shadow: -0.2em 0 0.2em rgb(21, 156, 246);
+  border: none;
+  border-radius: 10%;
+  text-align: center;
+  padding-top: 19%;
+}
+
+
+.ball0 {
+  margin-left: 90%;
+  width: 50px;
+  height: 50px;
+  /* margin-left: 1%; */
+  border-radius: 50%;
+  position: absolute;
+  bottom: 0;
+  animation: bounce 2s infinite ease-in-out;
+  box-shadow: 0 0 50px rgb(255, 0, 0);
+}
+
+
+@keyframes bounce {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-500px);
+  }
+}
+
+
+
+.ball1 {
+  margin-left: 94%;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 0;
+  animation: bounce1 6s infinite ease-in-out;
+  box-shadow: 0 0 50px rgb(5, 253, 245);
+}
+
+
+@keyframes bounce1 {
+
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    /* margin-right: -90%; */
+    transform: translateY(900px);
+  }
+}
+
+
+.ball2 {
+  margin-left: 97%;
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  bottom: 0;
+  animation: bounce2 16s infinite ease-in-out;
+  box-shadow: 0 0 50px rgb(64, 255, 0);
+
+}
+
+@keyframes bounce2 {
+
+  0% {
+    transform: translateY(-0px);
+  }
+
+  50% {
+    transform: translateY(6560px);
+  }
+}
+
+
+
+.ball3 {
+  width: 50px;
+  height: 50px;
+  margin-left: 70%;
+  box-shadow: 0 0 50px rgb(75, 5, 253);
+  border-radius: 50%;
+  position: absolute;
+  bottom: 0;
+  animation: bounce3 1s infinite ease-in-out, move3 6s infinite linear;
+}
+
+
+@keyframes bounce3 {
+
+  0%,
+  100% {
+    transform: translateY(10);
+  }
+
+  50% {
+    transform: translateY(-300px);
+  }
+}
+
+@keyframes move3 {
+  0% {
+    right: 0;
+  }
+
+  100% {
+    right: 200vw;
+  }
+}
+
+
+.scroll-nav button:hover {
+  background-color: #388e3c;
+}
+
+
+.card-slider{
+  /* margin-top: -10%; */
+  padding-top: 10%;
+  overflow: hidden;
+  width: 800px;
+  height: 800px;
+  position: relative;
+  margin-top: 190px;
+  margin: 3rem auto;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-track{
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  width: max-content;
+}
+
+#cardTrack{
+
+  animation-name: cards;
+animation-iteration-count: infinite;
+animation-delay: 3s;
+animation-fill-mode: backwards;
+animation-duration: 5s;
+animation-timing-function: ease-in;
+}
+
+.card{
+  /* margin-top: -10%; */
+  position:relative;
+  width: 800px;
+  height: 800px;
+  margin-right: 10px;
+  flex-shrink: 0;
+  color: aliceblue;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.6s ease-in-out;
+  border-radius: 10px;
+/* 
+animation-name: cards;
+animation-iteration-count: infinite;
+animation-delay: 3s;
+animation-fill-mode: both;
+animation-duration: 5s;
+animation-timing-function: ease-in-out; */
+}
+
+
+@keyframes cards{
+  from{
+
+    /* opacity: 0.1; */
+  transition: transform 0.5s ease-in;
+        
+  }
+  to{
+    /* opacity: 1; */
+    transition: transform 0.6s ease-in;
+
+  }
+}
+
+.card img{
+  /* width: 800px; */
+  /* height: 800px; */
+}
+
+
+button{
+  padding: 10px 20px;
+  /* margin-right: -10px -10px; */
+  margin-left: 30%;
+  background-color: #fff;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover{
+  background: #555;
+}
+ .card-a img{
+  /* width: 400px; */
+  /* height: 400px; */
+}
+.card-b img{
+  width: 600px;
+  height: 900px;
+}
+.card-c img{
+  width: 650px;
+  height: 800px;
+}
+.card-d img{
+  width: 700px;
+  height: 900px;
+}
+.card-e img{
+  width: 600px;
+  height: 900px;
+}
+.card-f img{
+  width: 500px;
+  height: 500px;
+}
+.card-g img{
+  width: 600px;
+  height: 800px;
+}
+.card-h img{
+  width: 650px;
+  height: 800px;
+}
+.card-i img{
+  width: 650px;
+  height: 700px;
+}
+.card-j img{
+  width: 600px;
+  height: 700px;
+}
+.card-k img{
+  width: 560px;
+  height: 700px;
+}
+/* .card-l img{ */
+  /* width: 400px; */
+  /* height: 400px; */
+/* } */
+.card-m img{
+  width: 800px;
+  height: 800px;
+}
+
+
+.chemistry{
+  margin-left: 35%;
+  margin-right: 10%;
+  padding-top: 4%;
+  /* margin-top: 30%; */
+}
+
+
+#periodic-table {
+  display: grid;
+  grid-template-columns: repeat(18, 60px);
+  grid-auto-rows: 60px;
+  gap: 4px;
+  justify-content: center;
+  /* background: #fff; */
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.element-btn {
+  /* background-color: #d1eaff; */
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  font-size: 14px;
+  padding: 5px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.element-btn:hover {
+  transform: scale(1.1);
+  background-color: #a5d8ff;
+}
+
+
+.element-btn:nth-child(1){
+  background-color: #00ffcc;
+}
+
+.element-btn:nth-child(2){
+  background-color: #7a1354d0;
+}
+
+.element-btn:nth-child(3n){
+  background-color: #0c1b90;
+}
+.element-btn:nth-child(4n){
+  background-color: #29900c;
+}
+.element-btn:nth-child(5n){
+  background-color: #ffe100;
+}

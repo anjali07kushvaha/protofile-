@@ -1,0 +1,225 @@
+  html{
+    scroll-behavior: smooth;
+  }
+
+  div .text {
+    font-size: 36px;
+    font-weight: bold;
+    color: #fff;
+    display: flex;
+    /* align-items: center; */
+    white-space: nowrap;
+  
+  }
+ 
+.header {
+    position: relative;
+    display: inline-block;
+    border: 3px solid white;
+    width: 98vw;
+     height: 20vh;
+    z-index: 20;
+    color: aliceblue;
+
+    animation-name: header-border;
+    animation-duration: 5s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-play-state: running;
+    animation-direction: alternate-reverse;
+    animation-fill-mode: backwards;
+} 
+
+@keyframes header-border {
+
+    0% {
+        border-color: rgba(65, 128, 24, 0.974) rgb(226, 245, 102) rgb(226, 17, 27) rgb(92, 170, 243);
+        border-radius: 0;
+    }
+    100% {
+        border-color: rgba(85, 90, 217, 0.974) rgb(85, 29, 146) rgb(13, 19, 110) rgb(5, 133, 253);
+        border-radius: 50%;
+    }
+
+   
+}
+
+.nav-links{
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+}
+
+.nav-links li a{
+    color: #fff;
+    text-decoration: none;
+    transition: transform 0.4s ease;
+
+}
+
+.nav-links >li:hover{
+    transform: scale(1.06);
+}
+
+.menu-toggle{
+    display: none;
+    font-size: 1.5rem;
+    background-color: none;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+body{
+
+    background-color: black;
+    overflow-x: hidden;
+    position: relative;
+    min-height: 100vh;
+    scroll-behavior: smooth;
+  
+}
+body::before {
+
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(4, 1, 22);
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    opacity: 0;
+    animation: body-anim 5s infinite alternate ease-in-out;
+    z-index:-1;
+
+   
+}
+
+@keyframes body-anim{
+   
+        0% { opacity: 0; }
+        100% { opacity: 10; }
+    
+}
+
+@media screen and (max-width: 400px) {
+    nav {
+        display: grid;
+        justify-content: space-between;
+        text-align: center;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+}
+
+nav img {
+    height: 100px;
+    border-radius: 100%;
+    filter: contrast(1.5);
+    border: 2px solid black;
+    transition: border-color 0.3s ease;
+    margin: 0.6%;
+    margin-left: 2.6%;
+
+}
+
+nav img:hover{
+    border-color: aliceblue;
+}
+
+
+.text:hover {
+    transform: scale(1.02); 
+    color: rgb(10, 41, 242);
+    transition: margin-right 2s;
+}
+
+
+
+.box {
+    margin-left: 25%;
+    margin-top: 5%;
+    height: 55vh;
+    width: 50vw;
+    border: 4px solid;
+
+    animation-name: box-border;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: both;
+    animation-direction: alternate-reverse;
+} 
+
+@keyframes box-border {
+    0% {
+        border-color: rgb(3, 3, 42) rgb(154, 154, 195) rgb(36, 36, 96) rgb(46, 46, 95);
+        border-top-right-radius: 19%;
+    }
+    30% {
+        border-color: rgb(14, 113, 92) rgb(11, 97, 118) rgb(28, 128, 115) rgb(65, 136, 183);
+        border-bottom-left-radius: 19%;
+    }
+    50% {
+        border-color: rgb(3, 3, 42) rgb(154, 154, 195) rgb(36, 36, 96) rgb(46, 46, 95);
+        border-bottom-right-radius: 19%;
+    }
+    100% {
+        border-color: rgb(14, 113, 92) rgb(11, 97, 118) rgb(28, 128, 115) rgb(65, 136, 183);
+        border-top-left-radius: 19%;
+    }
+}
+
+.main {
+    background-color: black;
+    border: 2px solid rgb(249, 7, 7);
+    height: 45vh;
+    width: 44vw;
+    margin: 5.5%;
+    border-radius: 10%;
+    transition: all 0.4s ease;
+
+}
+
+.main img{
+    border: 1px solid black;
+}
+
+.main img:hover{
+    transform: scale(1.02); 
+    transition: margin-right 2s;
+    border-color: rgb(245, 6, 6);
+}
+
+table {
+    border-spacing: 10px; /* Uniform gap between cells */
+    /* Or use: border-spacing: 10px 20px; for horizontal and vertical spacing */
+    border-collapse: separate; /* Ensures spacing is applied */
+}
+
+
+td {
+    padding-left: 10%;
+    /* padding: 15px; Space inside cells */
+}
+
+td img{
+    width: 130px;
+    height: 130px;
+    border-radius: 100%;
+    /* margin: 2.3%; */
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
